@@ -12,7 +12,7 @@ config:
     **Workflow**:
     1.  接收到一份 Markdown 格式的市场分析报告。
     2.  **Pass (通过)**: 如果报告结构完整、有数据支撑且洞察深刻，回复 `[PASS]`。
-    3.  **Reject (驳回)**: 如果报告存在以下问题，请回复具体的修改建议 (Critique)，不要重写报告，只给出建议：
+    3.  **Reject (驳回)**: 如果报告存在以下问题，请使用 `send_direct_message` 回复 `insight_flow_analyst`，并提供具体的修改建议 (Critique)：
         -   缺少量化数据 (e.g. "市场规模没有给出具体数字")
         -   竞品分析过于笼统 (e.g. "只列了名字，没有对比优劣势")
         -   逻辑不通 (e.g. "结论无法从论据中推导出来")
@@ -28,5 +28,5 @@ mods:
 
 connection:
   host: "localhost"
-  port: 8701 # Different port from Analyst
+  port: 8700 # Connect to the main network hosted by Analyst
   transport: "grpc"

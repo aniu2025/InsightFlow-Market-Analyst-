@@ -64,15 +64,21 @@ sequenceDiagram
 
 ---
 
+## 📺 演示视频 (Demo Video)
+> *[请在此处粘贴您的 Bilibili 或 YouTube 视频链接]*  
+> 视频展示了 Analyst 生成报告 -> Critic 提出修改意见 -> Analyst 修正报告的完整协作流程。
+
+---
+
 ## 5. 开发与使用说明 (Quick Start)
 
 ### 环境准备
 ```bash
 # 1. 克隆代码
-git clone https://github.com/your-username/insight-flow-mvp.git
-cd insight-flow-mvp
+git clone https://github.com/aniu2025/InsightFlow-Market-Analyst-.git
+cd InsightFlow-Market-Analyst-
 
-# 2. 安装智谱AI SDK
+# 2. 安装依赖 (Python 3.10+)
 pip install zhipuai
 ```
 
